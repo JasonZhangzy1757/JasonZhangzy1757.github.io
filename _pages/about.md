@@ -199,7 +199,7 @@ Alignment</a>
 <div class="logo-box">
   <img src="images/logo-bytedance.png" alt="bytedance">
   <div class="logo-box-text">
-    <p><strong>ByteDance</strong> <i>Seattle, WA, USA</i></p>
+    <p><strong>ByteDance Seed</strong> <i>Seattle, WA, USA</i></p>
     <ul>
       <li><strong>Research Scientist (Intern)</strong> <em>Jul. 2026 – Oct. 2026</em></li>
     </ul>
