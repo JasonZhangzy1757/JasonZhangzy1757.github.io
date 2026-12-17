@@ -103,68 +103,77 @@ For more details, please check my CV [here](https://jasonzhangzy1757.github.io/f
 
 You can find the full list of my articles on my [Google Scholar](https://scholar.google.com/citations?user=qJURp_AAAAAJ&hl=en) profile.
 
-<!-- One block per paper: badge = venue, then image, title link, authors.
+<!-- One block per paper: image, then the venue badge above the title link, then authors.
+     Preprints use class="badge preprint" (outlined, so accepted venues stand out).
      Only papers where I am the first-listed author; the others go to Collaborative Publications below.
      Both lists: newest first by venue date, papers of the same venue together; preprints by their arXiv month. -->
 <div class="paper-box">
-  <div class="paper-box-image"><div class="badge">ICLR'27</div><img src="images/driftbenchpp.png" alt="driftbenchpp"></div>
+  <div class="paper-box-image"><img src="images/driftbenchpp.png" alt="driftbenchpp"></div>
   <div class="paper-box-text">
+    <div class="badge">ICLR'27</div>
     <a href="https://arxiv.org/abs/2609.38604">Beyond Oracle Communication: Benchmarking Interactive Intent Alignment Under Miscommunication and Evolving User Intent</a>
     <p><strong>Zheyuan Zhang</strong>, Mengyuan Chao, Ke Xiao, Ziyi Chen, Daoan Zhang, Yan Zhang, Yanfang Ye, Wei Xu</p>
   </div>
 </div>
 
 <div class="paper-box">
-  <div class="paper-box-image"><div class="badge">ICLR'27</div><img src="images/GCPO.png" alt="gcpo"></div>
+  <div class="paper-box-image"><img src="images/GCPO.png" alt="gcpo"></div>
   <div class="paper-box-text">
+    <div class="badge">ICLR'27</div>
     <a href="https://openreview.net/pdf?id=PetbEgY8Bs">Regulating What Policies Learn From: Geometry-aware Calibrated Policy Optimization</a>
     <p><strong>Zheyuan Zhang</strong>, Kaiwen Shi, Han Bao, Zehong Wang, Tianyi Ma, Yanfang Ye</p>
   </div>
 </div>
 
 <div class="paper-box">
-  <div class="paper-box-image"><div class="badge">Arxiv 26 Aug.</div><img src="images/rail.png" alt="rail"></div>
+  <div class="paper-box-image"><img src="images/rail.png" alt="rail"></div>
   <div class="paper-box-text">
+    <div class="badge preprint">Arxiv 26 Aug.</div>
     <a href="https://arxiv.org/abs/2608.05080">Optimizing What Policies Learn From: Recoverability-aware Rollout Intervention Learning</a>
     <p><strong>Zheyuan Zhang</strong>, Manqing Mao, Hong Wang, Zhuoer Wang, Samson Koelle, Jie Yuan, Yanjun Lin, James Feng, Nikki Lijing Kuang, Yanfang Ye, Wei Niu</p>
   </div>
 </div>
 
 <div class="paper-box">
-  <div class="paper-box-image"><div class="badge">ACL'26 Main</div><img src="images/agentrouter.png" alt="agentrouter"></div>
+  <div class="paper-box-image"><img src="images/agentrouter.png" alt="agentrouter"></div>
   <div class="paper-box-text">
+    <div class="badge">ACL'26 Main</div>
     <a href="https://arxiv.org/abs/2510.05445">AgentRouter: A Knowledge-Graph-Guided LLM Router for Collaborative Multi-Agent Question Answering</a>
     <p><strong>Zheyuan Zhang</strong>*, Kaiwen Shi*, Zhengqing Yuan, Zehong Wang, Tianyi Ma, Keerthiram Murugesan, Vincent Galassi, Chuxu Zhang, Yanfang Ye</p>
   </div>
 </div>
 
 <div class="paper-box">
-  <div class="paper-box-image"><div class="badge">EACL'26 Findings</div><img src="images/mapro.png" alt="mapro"></div>
+  <div class="paper-box-image"><img src="images/mapro.png" alt="mapro"></div>
   <div class="paper-box-text">
+    <div class="badge">EACL'26 Findings</div>
     <a href="https://arxiv.org/abs/2510.07475">MAPRO: Recasting Multi-Agent Prompt Optimization as Maximum a Posteriori Inference</a>
     <p><strong>Zheyuan Zhang</strong>, Lin Ge, Hongjiang Li, Weicheng Zhu, Chuxu Zhang, Yanfang Ye</p>
   </div>
 </div>
 
 <div class="paper-box">
-  <div class="paper-box-image"><div class="badge">ACL'25 Main</div><img src="images/ngqa.png" alt="ngqa"></div>
+  <div class="paper-box-image"><img src="images/ngqa.png" alt="ngqa"></div>
   <div class="paper-box-text">
+    <div class="badge">ACL'25 Main</div>
     <a href="https://arxiv.org/abs/2412.15547">NGQA: A Nutritional Graph Question Answering Benchmark for Personalized Health-aware Nutritional Reasoning</a>
     <p><strong>Zheyuan Zhang</strong>*, Yiyang Li*, Nhi Ha Lan Le*, Zehong Wang, Tianyi Ma, Vincent Galassi, Keerthiram Murugesan, Nuno Moniz, Werner Geyer, Nitesh V Chawla, Chuxu Zhang, Yanfang Ye</p>
   </div>
 </div>
 
 <div class="paper-box">
-  <div class="paper-box-image"><div class="badge">KDD'25</div><img src="images/mopi.png" alt="mopi"></div>
+  <div class="paper-box-image"><img src="images/mopi.png" alt="mopi"></div>
   <div class="paper-box-text">
+    <div class="badge">KDD'25</div>
     <a href="https://arxiv.org/abs/2412.08847">MOPI-HFRS: A Multi-objective Personalized Health-aware Food Recommendation System with LLM-enhanced Interpretation</a>
     <p><strong>Zheyuan Zhang</strong>, Zehong Wang, Tianyi Ma, Varun Sameer Taneja, Sofia Nelson, Nhi Ha Lan Le, Keerthiram Murugesan, Mingxuan Ju, Nitesh V Chawla, Chuxu Zhang, Yanfang Ye</p>
   </div>
 </div>
 
 <div class="paper-box">
-  <div class="paper-box-image"><div class="badge">KDD'24</div><img src="images/diet.png" alt="diet"></div>
+  <div class="paper-box-image"><img src="images/diet.png" alt="diet"></div>
   <div class="paper-box-text">
+    <div class="badge">KDD'24</div>
     <a href="https://arxiv.org/abs/2403.08820">Diet-ODIN: A Novel Framework for Opioid Misuse Detection with Interpretable Dietary Patterns</a>
     <p><strong>Zheyuan Zhang</strong>*, Zehong Wang*, Shifu Hou, Evan Hall, Landon Bachman, Vincent Galassi, Jasmine White, Nitesh V. Chawla, Chuxu Zhang, Yanfang Ye</p>
   </div>
@@ -176,24 +185,27 @@ You can find the full list of my articles on my [Google Scholar](https://scholar
 <!-- Papers where I am not the first-listed author (co-first listed second, or second author).
      Selected Publications above holds only papers where I am the first-listed author. -->
 <div class="paper-box">
-  <div class="paper-box-image"><div class="badge">ICLR'27</div><img src="images/cleat.png" alt="cleat"></div>
+  <div class="paper-box-image"><img src="images/cleat.png" alt="cleat"></div>
   <div class="paper-box-text">
+    <div class="badge">ICLR'27</div>
     <a href="https://arxiv.org/abs/2610.12655">CLEAT: Learning Value-Guided Clarification for Interactive Agents</a>
     <p>Jiatan Huang, <strong>Zheyuan Zhang</strong>, Ziming Li, Tianyi Ma, Mingchen Li, Yanfang Ye, Chuxu Zhang</p>
   </div>
 </div>
 
 <div class="paper-box">
-  <div class="paper-box-image"><div class="badge">EACL'27 Findings</div><img src="images/evolverouter.png" alt="evolverouter"></div>
+  <div class="paper-box-image"><img src="images/evolverouter.png" alt="evolverouter"></div>
   <div class="paper-box-text">
+    <div class="badge">EACL'27 Findings</div>
     <a href="https://arxiv.org/pdf/2604.05149">EvolveRouter: Co-Evolving Routing and Prompt for Multi-Agent Question Answering</a>
     <p>Jiatan Huang*, <strong>Zheyuan Zhang</strong>*, Kaiwen Shi, Yanfang Ye, Chuxu Zhang</p>
   </div>
 </div>
 
 <div class="paper-box">
-  <div class="paper-box-image"><div class="badge">EMNLP'26 Findings</div><img src="images/sage.png" alt="sage"></div>
+  <div class="paper-box-image"><img src="images/sage.png" alt="sage"></div>
   <div class="paper-box-text">
+    <div class="badge">EMNLP'26 Findings</div>
     <a href="https://arxiv.org/abs/2606.11512">SAGE: Answer-Conditioned Uncertainty Targets for Verbal Uncertainty
 Alignment</a>
     <p>Kaiwen Shi*, <strong>Zheyuan Zhang</strong>*, Yanfang Ye</p>
@@ -201,16 +213,18 @@ Alignment</a>
 </div>
 
 <div class="paper-box">
-  <div class="paper-box-image"><div class="badge">ICML'26</div><img src="images/driftbench.png" alt="driftbench"></div>
+  <div class="paper-box-image"><img src="images/driftbench.png" alt="driftbench"></div>
   <div class="paper-box-text">
+    <div class="badge">ICML'26</div>
     <a href="https://arxiv.org/abs/2602.02455">Drift-Bench: Diagnosing Cooperative Breakdowns in LLM Agents under Input Faults via Multi-Turn Interaction</a>
     <p>Han Bao, <strong>Zheyuan Zhang</strong>, Pengcheng Jing, Zhengqing Yuan, Kaiwen Shi, Yanfang Ye</p>
   </div>
 </div>
 
 <div class="paper-box">
-  <div class="paper-box-image"><div class="badge">EACL'26 Main</div><img src="images/ngrouter.png" alt="ngrouter"></div>
+  <div class="paper-box-image"><img src="images/ngrouter.png" alt="ngrouter"></div>
   <div class="paper-box-text">
+    <div class="badge">EACL'26 Main</div>
     <a href="https://arxiv.org/abs/2510.09854">NG-Router: Graph-Supervised Multi-Agent Collaboration for Nutrition Question Answering</a>
     <p>Kaiwen Shi*, <strong>Zheyuan Zhang</strong>*, Zhengqing Yuan, Keerthiram Murugesan, Vincent Galassi, Chuxu Zhang, Yanfang Ye</p>
   </div>
@@ -290,25 +304,26 @@ Alignment</a>
 
 I've been fortunate to mentor and work alongside many brilliant minds:
 
-<!-- One line per mentee:  - **[Name](link)** Role, School <i>dates</i> -->
+<!-- One line per mentee:  - **[Name](link)** Role, School <i>dates</i>
+     Both lists by start date, newest first. -->
 <div class="people" markdown="1">
 
 ### Current Mentees
 
-- **Changzhi Liu** Amazon <i>Oct. 2026 – present</i>
+- **[Yinuo Yang](https://inonnno.github.io/Yinuo.me/)** Ph.D. Student, University of Notre Dame <i>Nov. 2026 – present</i>
+- **[Yukun Yang](https://yangruakaka.github.io/resume_personal_website/)** Ph.D. Student, University of Notre Dame <i>Nov. 2026 – present</i>
+- **[Changzhi Liu](https://www.linkedin.com/in/changzhi-liu/)** Amazon <i>Oct. 2026 – present</i>
 - **[Han Bao](https://wad3birch.github.io/)** Ph.D. Student, University of Notre Dame <i>Sept. 2025 – present</i>
 - **[Jiatan Huang](https://j-huang01.github.io/)** Ph.D. Student, University of Connecticut <i>Aug. 2025 – present</i>
 - **[Kaiwen Shi](https://scholar.google.com/citations?user=2SUGJDcAAAAJ&hl=zh-CN)** Ph.D. Student, University of Notre Dame <i>Mar. 2025 – present</i>
-- **[Yinuo Yang](https://inonnno.github.io/Yinuo.me/)** Ph.D. Student, University of Notre Dame <i>Nov. 2026 – present</i>
-- **[Yukun Yang](https://yangruakaka.github.io/resume_personal_website/)** Ph.D. Student, University of Notre Dame <i>Nov. 2026 – present</i>
 
 ### Former Mentees
 
 - **[Xiaoyu Ma](https://www.linkedin.com/in/xiaoyu-ma-29b8ba337/?originalSubdomain=sg)** M.S. Student, National University of Singapore <i>Oct. 2025 – Oct. 2026</i>
 - **[Nhi Le](https://www.linkedin.com/in/nhi-hl-le/)** M.S. Student, Brandeis University <i>Jun. 2024 – Jan. 2025</i>
-- **[Vinny Galassi](https://www.linkedin.com/in/vincent-galassi/)** Junior Undergraduate, University of Notre Dame <i>2023 – 2025</i>
 - **[Sofia Nelson](https://www.linkedin.com/in/sofia-nelson-7a5882273/)** Senior Undergraduate, University of Notre Dame <i>2024</i>
 - **[Varun Taneja](https://www.linkedin.com/in/varuntaneja7/)** Senior Undergraduate, University of Notre Dame <i>2024</i>
+- **[Vinny Galassi](https://www.linkedin.com/in/vincent-galassi/)** Junior Undergraduate, University of Notre Dame <i>2023 – 2025</i>
 - **[Evan Hall](https://www.linkedin.com/in/evan-hall-703b341a3/)** Senior Undergraduate, University of Notre Dame <i>2023 – 2024</i>
 - **[Landon Bachman](https://www.linkedin.com/in/landon-bachman-983740203/)** Senior Undergraduate, University of Notre Dame <i>2023 – 2024</i>
 - **[Jasmine White](https://www.linkedin.com/in/jasmine-white-13b46021b/)** Senior Undergraduate, Purdue University <i>2023 – 2024</i>
@@ -331,12 +346,12 @@ I've been fortunate to mentor and work alongside many brilliant minds:
 
 <h1 id="invited-talks">Invited Talks</h1>
 
-<!-- One line per talk:  * <i>date</i> **Title** @ where -->
+<!-- One line per talk, newest first:  * <i>date</i> **Title** @ where -->
 <div class="dated talks" markdown="1">
 
-* <i>Sept. 2024</i> **MOPI-HFRS** @ IBM Research, Thomas J. Watson Research Center.
-* <i>Jun. 2025</i> **LLM Agents for Code Generation** @ Amazon BRP.
 * <i>Dec. 2026</i> **Interactive Intent Alignment: Problems, Gaps, and Roadmap** @ Amazon AgentCore.
+* <i>Jun. 2025</i> **LLM Agents for Code Generation** @ Amazon BRP.
+* <i>Sept. 2024</i> **MOPI-HFRS** @ IBM Research, Thomas J. Watson Research Center.
 
 </div>
 
