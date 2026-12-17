@@ -104,7 +104,8 @@ For more details, please check my CV [here](https://jasonzhangzy1757.github.io/f
 You can find the full list of my articles on my [Google Scholar](https://scholar.google.com/citations?user=qJURp_AAAAAJ&hl=en) profile.
 
 <!-- One block per paper: badge = venue, then image, title link, authors.
-     Only papers where I am the first-listed author; the others go to Collaborative Publications below. -->
+     Only papers where I am the first-listed author; the others go to Collaborative Publications below.
+     Both lists: newest first by venue date, papers of the same venue together; preprints by their arXiv month. -->
 <div class="paper-box">
   <div class="paper-box-image"><div class="badge">ICLR'27</div><img src="images/driftbenchpp.png" alt="driftbenchpp"></div>
   <div class="paper-box-text">
@@ -114,18 +115,18 @@ You can find the full list of my articles on my [Google Scholar](https://scholar
 </div>
 
 <div class="paper-box">
-  <div class="paper-box-image"><div class="badge">Arxiv 26 Aug.</div><img src="images/rail.png" alt="rail"></div>
-  <div class="paper-box-text">
-    <a href="https://arxiv.org/abs/2608.05080">Optimizing What Policies Learn From: Recoverability-aware Rollout Intervention Learning</a>
-    <p><strong>Zheyuan Zhang</strong>, Manqing Mao, Hong Wang, Zhuoer Wang, Samson Koelle, Jie Yuan, Yanjun Lin, James Feng, Nikki Lijing Kuang, Yanfang Ye, Wei Niu</p>
-  </div>
-</div>
-
-<div class="paper-box">
   <div class="paper-box-image"><div class="badge">ICLR'27</div><img src="images/GCPO.png" alt="gcpo"></div>
   <div class="paper-box-text">
     <a href="https://openreview.net/pdf?id=PetbEgY8Bs">Regulating What Policies Learn From: Geometry-aware Calibrated Policy Optimization</a>
     <p><strong>Zheyuan Zhang</strong>, Kaiwen Shi, Han Bao, Zehong Wang, Tianyi Ma, Yanfang Ye</p>
+  </div>
+</div>
+
+<div class="paper-box">
+  <div class="paper-box-image"><div class="badge">Arxiv 26 Aug.</div><img src="images/rail.png" alt="rail"></div>
+  <div class="paper-box-text">
+    <a href="https://arxiv.org/abs/2608.05080">Optimizing What Policies Learn From: Recoverability-aware Rollout Intervention Learning</a>
+    <p><strong>Zheyuan Zhang</strong>, Manqing Mao, Hong Wang, Zhuoer Wang, Samson Koelle, Jie Yuan, Yanjun Lin, James Feng, Nikki Lijing Kuang, Yanfang Ye, Wei Niu</p>
   </div>
 </div>
 
@@ -183,19 +184,19 @@ You can find the full list of my articles on my [Google Scholar](https://scholar
 </div>
 
 <div class="paper-box">
+  <div class="paper-box-image"><div class="badge">EACL'27 Findings</div><img src="images/evolverouter.png" alt="evolverouter"></div>
+  <div class="paper-box-text">
+    <a href="https://arxiv.org/pdf/2604.05149">EvolveRouter: Co-Evolving Routing and Prompt for Multi-Agent Question Answering</a>
+    <p>Jiatan Huang*, <strong>Zheyuan Zhang</strong>*, Kaiwen Shi, Yanfang Ye, Chuxu Zhang</p>
+  </div>
+</div>
+
+<div class="paper-box">
   <div class="paper-box-image"><div class="badge">EMNLP'26 Findings</div><img src="images/sage.png" alt="sage"></div>
   <div class="paper-box-text">
     <a href="https://arxiv.org/abs/2606.11512">SAGE: Answer-Conditioned Uncertainty Targets for Verbal Uncertainty
 Alignment</a>
     <p>Kaiwen Shi*, <strong>Zheyuan Zhang</strong>*, Yanfang Ye</p>
-  </div>
-</div>
-
-<div class="paper-box">
-  <div class="paper-box-image"><div class="badge">EACL'27 Findings</div><img src="images/evolverouter.png" alt="evolverouter"></div>
-  <div class="paper-box-text">
-    <a href="https://arxiv.org/pdf/2604.05149">EvolveRouter: Co-Evolving Routing and Prompt for Multi-Agent Question Answering</a>
-    <p>Jiatan Huang*, <strong>Zheyuan Zhang</strong>*, Kaiwen Shi, Yanfang Ye, Chuxu Zhang</p>
   </div>
 </div>
 
