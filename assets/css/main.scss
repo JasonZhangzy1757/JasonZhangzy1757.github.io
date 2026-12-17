@@ -1252,17 +1252,17 @@ html.no-js .theme-toggle { display: none; }
 /* venue label above the title: the first thing read on a card (his request, 2026-12-17) */
 .badge {
   display: inline-block;
-  margin: 0 0 0.65rem;
-  padding: 0.34rem 0.7rem 0.3rem;
+  margin: 0 0 0.6rem;
+  padding: 0.3rem 0.64rem 0.27rem;
   color: var(--venue-fg);
   font-family: $monospace;
-  font-size: 0.9rem;
+  font-size: 0.83rem;   // about 14px on a computer, below the 18px title (his pick)
   font-weight: 700;
   line-height: 1.3;
   letter-spacing: 0.06em;
   text-transform: uppercase;
   background: var(--venue-bg);
-  border-radius: 7px;
+  border-radius: 6px;
 }
 
 /* a preprint is only outlined, so accepted venues stand out */

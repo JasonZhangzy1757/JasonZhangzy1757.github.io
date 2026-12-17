@@ -312,7 +312,6 @@ I've been fortunate to mentor and work alongside many brilliant minds:
 
 - **[Yinuo Yang](https://inonnno.github.io/Yinuo.me/)** Ph.D. Student, University of Notre Dame <i>Nov. 2026 – present</i>
 - **[Yukun Yang](https://yangruakaka.github.io/resume_personal_website/)** Ph.D. Student, University of Notre Dame <i>Nov. 2026 – present</i>
-- **[Changzhi Liu](https://www.linkedin.com/in/changzhi-liu/)** Amazon <i>Oct. 2026 – present</i>
 - **[Han Bao](https://wad3birch.github.io/)** Ph.D. Student, University of Notre Dame <i>Sept. 2025 – present</i>
 - **[Jiatan Huang](https://j-huang01.github.io/)** Ph.D. Student, University of Connecticut <i>Aug. 2025 – present</i>
 - **[Kaiwen Shi](https://scholar.google.com/citations?user=2SUGJDcAAAAJ&hl=zh-CN)** Ph.D. Student, University of Notre Dame <i>Mar. 2025 – present</i>
